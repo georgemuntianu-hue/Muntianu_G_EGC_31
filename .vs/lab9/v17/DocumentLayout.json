@@ -1,0 +1,542 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\ConsolePanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\shader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:shader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\uniformset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:uniformset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\glsl shaders\\gradient.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:glsl shaders\\gradient.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\labscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:labscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\glsl shaders\\palette.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:glsl shaders\\palette.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\glsl shaders\\noise.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:glsl shaders\\noise.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|c:\\users\\munti\\downloads\\lab9\\lab9\\glsl shaders\\pattern.frag||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0103A941-E68C-4E1A-B962-7B3C6D538BCB}|lab9.csproj|solutionrelative:glsl shaders\\pattern.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\ColorUtil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Clock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\rings.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\procedural.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\pattern.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\palette.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\noise.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\gradient.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\basic.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\basic.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\background.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shaders\\background.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\UniformSet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Tween.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Transform3D.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shapes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\ShaderLibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Shader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\SceneObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Scene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\ParamPanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Mesh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Material.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\LabScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Input.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\FixedCamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\luca\\EgcLab07\\Easing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T15:30:42.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "noise.frag",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\noise.frag",
+              "RelativeDocumentMoniker": "glsl Shaders\\noise.frag",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\noise.frag",
+              "RelativeToolTip": "glsl Shaders\\noise.frag",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:42:45.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "palette.frag",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\palette.frag",
+              "RelativeDocumentMoniker": "glsl Shaders\\palette.frag",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\palette.frag",
+              "RelativeToolTip": "glsl Shaders\\palette.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:41:16.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "pattern.frag",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\pattern.frag",
+              "RelativeDocumentMoniker": "glsl Shaders\\pattern.frag",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\pattern.frag",
+              "RelativeToolTip": "glsl Shaders\\pattern.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:37:54.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LabScene.cs",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\LabScene.cs",
+              "RelativeDocumentMoniker": "LabScene.cs",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\LabScene.cs",
+              "RelativeToolTip": "LabScene.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAArwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:37:10.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "gradient.frag",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\gradient.frag",
+              "RelativeDocumentMoniker": "glsl Shaders\\gradient.frag",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\glsl Shaders\\gradient.frag",
+              "RelativeToolTip": "glsl Shaders\\gradient.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:36:41.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UniformSet.cs",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\UniformSet.cs",
+              "RelativeDocumentMoniker": "UniformSet.cs",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\UniformSet.cs",
+              "RelativeToolTip": "UniformSet.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:35:29.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shader.cs",
+              "DocumentMoniker": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\Shader.cs",
+              "RelativeDocumentMoniker": "Shader.cs",
+              "ToolTip": "C:\\Users\\munti\\Downloads\\lab9\\lab9\\Shader.cs",
+              "RelativeToolTip": "Shader.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAArwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:33:35.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsolePanel.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\ConsolePanel.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\ConsolePanel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:26.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ColorUtil.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\ColorUtil.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\ColorUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:26.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Clock.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Clock.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Clock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:26.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "rings.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\rings.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\rings.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:26.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "procedural.vert",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\procedural.vert",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\procedural.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:26.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "pattern.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\pattern.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\pattern.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:26.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "palette.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\palette.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\palette.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:26.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "noise.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\noise.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\noise.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "gradient.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\gradient.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\gradient.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "basic.vert",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\basic.vert",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\basic.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "basic.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\basic.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\basic.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "background.vert",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\background.vert",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\background.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "background.frag",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shaders\\background.frag",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shaders\\background.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-25T06:20:25.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UniformSet.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\UniformSet.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\UniformSet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:24.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Tween.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Tween.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Tween.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:24.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Transform3D.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Transform3D.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Transform3D.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:24.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Shapes.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shapes.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shapes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:24.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShaderLibrary.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\ShaderLibrary.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\ShaderLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Shader.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Shader.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Shader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SceneObject.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\SceneObject.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\SceneObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Scene.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Scene.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Scene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Program.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ParamPanel.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\ParamPanel.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\ParamPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Mesh.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Mesh.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Mesh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:23.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Material.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Material.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Material.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LabScene.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\LabScene.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\LabScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Input.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Input.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Input.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Game.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FixedCamera.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\FixedCamera.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\FixedCamera.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Easing.cs",
+              "DocumentMoniker": "D:\\luca\\EgcLab07\\Easing.cs",
+              "ToolTip": "D:\\luca\\EgcLab07\\Easing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T06:20:22.237Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
